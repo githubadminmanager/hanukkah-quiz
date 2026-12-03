@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:">
+  <title>חידון חנוכה</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+  <main>
+    <h1>🕎 חידון חנוכה</h1>
+    <div id="menorah" role="img" aria-label="חנוכייה"></div>
+
+    <section id="start" class="card">
+      <h2>כמה אתם יודעים על חנוכה?</h2>
+      <p>8 שאלות. כל תשובה נכונה מדליקה נר.</p>
+      <button id="go" class="big" type="button">מתחילים!</button>
+    </section>
+
+    <section id="quiz" class="card" hidden>
+      <div class="bar"><span id="fill"></span></div>
+      <p id="count"></p>
+      <h2 id="question"></h2>
+      <div id="answers"></div>
+      <p id="fact" role="status"></p>
+      <button id="next" class="big" type="button" hidden></button>
+    </section>
+
+    <section id="end" class="card" hidden>
+      <h2 id="verdict"></h2>
+      <p id="score"></p>
+      <ul id="review"></ul>
+      <button id="again" class="big" type="button">שוב פעם</button>
+    </section>
+  </main>
+  <script src="quiz.js"></script>
+</body>
+</html>
